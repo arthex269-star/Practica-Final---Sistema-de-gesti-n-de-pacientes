@@ -2,9 +2,13 @@
 
 -------------------INTEGRANTES-----------------------
 Alan Albert Del Rosario Martinez (2025-0370)
+
 Ashley Nicole Salas Antiles 2025-0359
+
 Yineisy Sosa 2023-1011
+
 Esmailin Carrasco 2025-0458
+
 Diego S. Eusebio 2025-0611
 
 ---------------FUNCIONALIDAD Del Programa------------
