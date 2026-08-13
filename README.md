@@ -1,6 +1,7 @@
 # Practica-Final Sistema de gestion de pacientes
 
 -------------------INTEGRANTES-----------------------
+
 Alan Albert Del Rosario Martinez (2025-0370)
 
 Ashley Nicole Salas Antiles 2025-0359
